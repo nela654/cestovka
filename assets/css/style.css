@@ -50,6 +50,13 @@ h1,h2,h3{
     margin: 0;
 }
 
+.kontajner{
+max-width: 1200px;
+margin: 0 auto;
+padding: 0 var(--medzera-s);
+
+}
+
 .hlavicka{
 
     background-color: var(--primarna);
@@ -110,6 +117,7 @@ h1,h2,h3{
     border-radius: 4px;
     font-weight: 600;
     transition: all, 0.3s;
+    color: var(--pozadie-biela);
 }
 
 .tlacidlo:hover{
@@ -119,19 +127,83 @@ h1,h2,h3{
 }
 
 
-.dôvody{
-    background-color: var(--pozadie-svetla)
+.sekcia{
+    background-color: var(--pozadie-svetla);
+    padding: var(--medzera-x) 0;
+   
 
 }
 
+.sekcia__nadpis{
+  text-align: center;
+  padding-bottom: var(--medzera-x);
+ 
+}
+
 .vyhody{
+ display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--medzera-m);
+}
 
+.vyhoda__nazov{
 
+    color: var(--primarna);
+}
+
+.vyhoda__text{
+    color: var(--text-stredny);
 }
 
 .vyhoda{
 
 background-color: var(--pozadie-biela);
 padding: var(--medzera-m);
-box-shadow: 0px 2px 8px;
+box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+transition: 0.3s;
+gap: var(--medzera-m);
+border-radius: 7px;
+
+
 }
+
+
+
+.vyhoda:hover{
+
+    transform: translateY(-4px);
+}
+
+
+
+.destinacie{
+     display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--medzera-m);
+
+}
+
+
+.destinacia{
+
+background-color: var(--pozadie-biela);
+padding: var(--medzera-m);
+box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+transition: 0.3s;
+gap: var(--medzera-m);
+border-radius: 7px;
+}
+
+.destinacie__cena{
+
+    color: var(--akcent);
+    font-weight: bolder;
+}
+
+.destinacie__obrazok{
+
+    
+}
+
+
+
