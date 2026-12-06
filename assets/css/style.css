@@ -187,22 +187,69 @@ border-radius: 7px;
 .destinacia{
 
 background-color: var(--pozadie-biela);
-padding: var(--medzera-m);
 box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
 transition: 0.3s;
 gap: var(--medzera-m);
 border-radius: 7px;
+padding-bottom: var(--medzera-m);
 }
 
 .destinacie__cena{
 
     color: var(--akcent);
     font-weight: bolder;
+    margin-left: var(--medzera-m);
 }
 
 .destinacie__obrazok{
 
+        display: block;
+        margin: 0 0 var(--medzera-m) 0;
+        width: 100%;
+        border-radius: 7px;
+        
+        
+}
+
+.destinacie__nadpis{
+
+    margin-left: var(--medzera-m);
+}
+
+.destinacie__text{
+    margin-left: var(--medzera-m);
+}
+
+.destinacie__tlacidlo{
+    background-color: var(--akcent);
+    padding: 0.45rem var(--medzera-m);
+    border-radius: 4px;
+    font-weight: 600;
+    transition: all, 0.3s;
+    color: var(--pozadie-biela);
+    margin-left: var(--medzera-m);
     
+
+}
+
+
+.destinacie__tlacidlo:hover{
+
+    background-color: #ad4d08;
+
+}
+
+.pata{
+
+    background-color: var(--text-tmavy);
+    color: var(--pozadie-biela);
+    padding: var(--medzera-m);
+}
+
+.pata__nadpis{
+
+    color: var(--akcent);
+
 }
 
 
