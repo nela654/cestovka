@@ -30,6 +30,8 @@ font-size: 1rem;
 background-color: var(--pozadie-biela);
 color: var(--text-tmavy);
 
+
+
 }
 
 ul{
@@ -130,20 +132,19 @@ padding: 0 var(--medzera-s);
 .sekcia{
     background-color: var(--pozadie-svetla);
     padding: var(--medzera-x) 0;
-   
 
 }
 
 .sekcia__nadpis{
-  text-align: center;
-  padding-bottom: var(--medzera-x);
- 
+    text-align: center;
+    padding-bottom: var(--medzera-x);
+
 }
 
 .vyhody{
- display: grid;
-  grid-template-columns: 1fr;
-  gap: var(--medzera-m);
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--medzera-m);
 }
 
 .vyhoda__nazov{
@@ -177,9 +178,9 @@ border-radius: 7px;
 
 
 .destinacie{
-     display: grid;
-  grid-template-columns: 1fr;
-  gap: var(--medzera-m);
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--medzera-m);
 
 }
 
@@ -252,5 +253,12 @@ padding-bottom: var(--medzera-m);
 
 }
 
+
+.pata__dolnytext{
+
+    color: var(--text-stredny);
+    gap: var(--medzera-s);
+    text-align: center;
+}
 
 
